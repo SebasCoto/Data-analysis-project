@@ -22,7 +22,7 @@ from sklearn.manifold import TSNE
 
 
 # -----------------  cliente OpenAI -----------------
-client = OpenAI(api_key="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")
+client = OpenAI(api_key="OPENAI key")
 
 # ----------------- Selección de Archivos -----------------
 def seleccionar_archivos():
